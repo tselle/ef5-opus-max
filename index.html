@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0e13">
+<meta name="description" content="Emberfall: The Emberwild Saga. A party-based fantasy role-playing game in the manner of the late 1980s. An unofficial, non-commercial fan project.">
+<title>Emberfall: The Emberwild Saga</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d0e13'/%3E%3Cpath d='M16 4c2 6 8 8 8 15a8 8 0 0 1-16 0c0-4 3-5 4-9 2 2 2 4 2 5 2-3 3-6 2-11z' fill='%23e3b54a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<noscript><p class="nojs">Emberfall is a game written in JavaScript. Please allow scripts for this page and open it again.</p></noscript>
+
+<main id="app">
+  <section id="title" class="screen" aria-label="Title">
+    <canvas id="embers" aria-hidden="true"></canvas>
+    <div class="titlebox">
+      <h1 class="logo">Emberfall</h1>
+      <p class="sub">The Emberwild Saga</p>
+      <nav id="titlemenu" class="menu" aria-label="Main menu"></nav>
+      <p id="titlenote" class="note" role="status"></p>
+      <p class="fine">An unofficial, non-commercial fan project. Everything stays on this device.</p>
+    </div>
+  </section>
+
+  <section id="campaign" class="screen page" aria-label="Choose an adventure"></section>
+  <section id="assembly" class="screen page" aria-label="Assemble your company"></section>
+  <section id="library" class="screen page" aria-label="Library"></section>
+
+  <section id="game" class="screen" aria-label="Game">
+    <header id="hud">
+      <button id="hudparty" type="button" class="hudbtn" data-cmd="party" aria-expanded="false" aria-controls="party"><span class="pips" id="hudpips"></span><span class="lbl">Party</span></button>
+      <div id="hudwhere"><strong id="hudplace"></strong><span id="hudahead"></span></div>
+      <div id="hudstate"><span id="hudtime"></span><span id="hudgold"></span></div>
+    </header>
+    <div id="viewport">
+      <div id="stage" tabindex="-1" aria-label="View">
+        <canvas id="view3d" class="view"></canvas>
+        <canvas id="viewfx" class="viewfx" aria-hidden="true"></canvas>
+        <canvas id="overCanvas"></canvas>
+        <canvas id="combatCanvas"></canvas>
+        <div id="stagenote" role="status"></div>
+        <div id="boardtools" class="tools"></div>
+        <div id="pads"></div>
+      </div>
+      <aside id="party" aria-label="Party" hidden></aside>
+    </div>
+    <div id="console">
+      <div id="cmdbar" role="toolbar" aria-label="Commands"></div>
+      <div id="cmdhint" role="status"></div>
+      <div id="log" role="log" aria-label="Log" tabindex="0"></div>
+    </div>
+    <button id="minibox" type="button" class="minibox" aria-label="Open the map"><canvas id="minimap" width="500" height="420"></canvas><span id="minitip"></span></button>
+  </section>
+</main>
+
+<div id="modals"></div>
+<div id="toast" role="alert"></div>
+
+<script src="js/rules.js"></script>
+<script src="js/data.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/monsters.js"></script>
+<script src="js/wilds.js"></script>
+<script src="js/treasure.js"></script>
+<script src="js/adventures.js"></script>
+<script src="js/exchange.js"></script>
+<script src="js/figures.js"></script>
+<script src="js/view3d.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/overland.js"></script>
+<script src="js/campaign.js"></script>
+<script src="js/journal.js"></script>
+<script src="js/map.js"></script>
+<script src="js/bestiary.js"></script>
+<script src="js/navpad.js"></script>
+<script src="js/watch.js"></script>
+<script src="js/library.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
